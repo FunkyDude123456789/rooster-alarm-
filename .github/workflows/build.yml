@@ -1,0 +1,74 @@
+name: Build Rooster
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Logic tests
+        run: cd Core && swift test 2>&1 | tee ../tests.txt; exit ${PIPESTATUS[0]}
+      - name: Every sound opens on a Mac and is under 30 seconds
+        run: |
+          for f in App/Resources/Sounds/*.caf; do
+            d=$(afinfo "$f" | awk '/estimated duration/ {print $3}')
+            awk -v d="$d" 'BEGIN { exit !(d > 5 && d < 30) }' || { echo "Bad sound: $f ($d)"; exit 1; }
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-report, path: tests.txt }
+
+  app:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && xcodegen generate
+      - name: Build for iPhone
+        run: |
+          set -o pipefail
+          xcodebuild -project Rooster.xcodeproj -scheme Rooster -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build 2>&1 | tee build.txt | grep -E "error:|App/.*warning:|BUILD" || { grep -A6 "error:" build.txt; exit 1; }
+      - name: Pack the app
+        run: |
+          app=build/Build/Products/Release-iphoneos/Rooster.app
+          test "$(ls "$app"/*.caf | wc -l)" -eq 60
+          mkdir Payload && cp -R "$app" Payload/ && zip -qry Rooster.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with: { name: Rooster-iPhone-app, path: Rooster.ipa }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: build-log, path: build.txt }
+
+  screens:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && xcodegen generate
+      - name: Photograph every screen in a pretend iPhone
+        run: |
+          set -eo pipefail
+          id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS-26' in k for x in d[k] if x['name'].startswith('iPhone')][0])")
+          xcrun simctl boot "$id"
+          xcodebuild -project Rooster.xcodeproj -scheme Rooster -configuration Debug -destination "id=$id" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.txt | grep -E "error:|BUILD"
+          xcrun simctl bootstatus "$id" -b
+          xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/Rooster.app
+          mkdir shots
+          for s in onboarding home alarms editor analytics settings history awards pledge ring-math ring-phrase ring-mole ring-dance ring-steps ring-toilet; do
+            xcrun simctl launch --terminate-running-process "$id" app.rooster.alarm -demo $s
+            sleep 4
+            xcrun simctl io "$id" screenshot "shots/$s.png"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: screens, path: shots }

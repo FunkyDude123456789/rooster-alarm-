@@ -1,0 +1,40 @@
+name: Rooster
+options:
+  bundleIdPrefix: app.rooster
+  deploymentTarget: { iOS: "26.0" }
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Rooster:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Core/Sources/RoosterCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.rooster.alarm
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: build-info/Info.plist
+      properties:
+        CFBundleDisplayName: Rooster
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIBackgroundModes: [audio]
+        ITSAppUsesNonExemptEncryption: false
+        NSAlarmKitUsageDescription: Rooster rings at the times you choose, even in Silent Mode.
+        NSCameraUsageDescription: Used to check that you really did your objective. Nothing is saved or sent.
+        NSMotionUsageDescription: Used to count your steps for the Walk It Off objective.
+schemes:
+  Rooster:
+    build: { targets: { Rooster: all } }
+    run: { config: Debug }
