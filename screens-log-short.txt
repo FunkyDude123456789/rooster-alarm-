@@ -1,0 +1,4 @@
+** BUILD SUCCEEDED **
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/MissionViews.swift:120:77: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")`
+Ignoring --strip-bitcode because --sign was not passed

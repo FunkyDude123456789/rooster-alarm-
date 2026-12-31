@@ -1,0 +1,397 @@
+/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,1 --filter-for-device-os-version 26.2 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 26.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Rooster normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rooster -Onone @/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-generated-files.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-own-target-headers.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-project-headers.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-Swift.h -working-directory /Users/runner/work/rooster-alarm-/rooster-alarm- -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/ptrcheck-43VDX8NTY8YUE5ECFMIGJ8WV9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/ptrauth-90L2JOBALB5EHNADHYBQTVPGB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/DeveloperToolsSupport-342UWRS4BYK0IJ52N5M6K8BQO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_stdarg-ZTBTGFWO94SKRASLJKC62SO6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/SwiftShims-7F1S9R9NHAFRFZMGLATGVX5R2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/ActivityKit-91J20YL4BO6NROYCGVM5GLPI2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_stddef-CIJ90TCNZA49HP0OXM6CYHD30.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_AvailabilityInternal-9EAX737GGYPOER7DXBF4ER4AH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_SwiftConcurrencyShims-9GRUV92MVE577KH0MMYF0GS59.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_float-OJI0VOAJ6BHAA8JPHZXCATUS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_DarwinFoundation1-4XFOSFKMR9FLGDOAUMOSH9CHK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_stdbool-7WFZYZP5MTWFJ2QT9MK7YTJKP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/ExtensionFoundation-8ZYXFYD245JO24WALFZADOC4K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_limits-9ZBP7RRP8SONX8QSVMB94BTEO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_DarwinFoundation2-2TBKYE8RLSJUZ6VTUB94BGKKU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_tgmath-EJEUFZ4A2FNI1404M35Q5GIO9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/sys_types-3NW1THK19LF28E553H42HEKE8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_stdint-F12XJB4FVCF7ZMZQVG8I2QTOE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_stdatomic-734GQNVKTIR68R977IR47N43H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_DarwinFoundation3-53BIMQF07NR1WXHFCA43IHYXK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_intrinsics-E7TKVBKIUL6WG3JMQC7BZ6D5A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_Builtin_inttypes-BPMR5YQNIKYA8L277KDB57NCC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Darwin-F5G6LD4D8D6EZULSEMAKT5HO8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/simd-D7MLUAS0E4F7WO7V0FGHYGSDB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/MachO-831E1Y5FSNIUDMP5986SPYMME.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/ObjectiveC-DJZBLM6N440495J6DC91AIDBR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/os_object-9KRWTPQL3VJZFBEC3F6T1BWFM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/os_workgroup-6F4YXTGPDRPAKG2Z9H1TISRQ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Spatial-AH1U8GGM2FJVPZ3GXRNQH3HCD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Dispatch-5Y2VP4L2ISJHKPLXAB9ATA3MK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/dnssd-80A0YJ1K340JZZUY4IHLNQ66L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/XPC-5LS1ZDG3ILP4Q67GCT991CEB5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreFoundation-9GL2T832KUU2XGJW2RQUBXJOM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/os-46LRDMDHH47B2RQBLPQXLOWTI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreGraphics-C0Q7IHC61D1XPV9TLJY9Z7FAN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreAudioTypes-1FVDS6XUZCYI66UE3FK8IVCZE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CFNetwork-804HVDYEZUJ8IV8HQ9DZLDUMN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreAudio-BTNZZR1PWK5MGIGANCUI2WNBC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreText-BEAOF0UVJ8Y2NN6CACALMPOTA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/ImageIO-EZ4ZZFL59KKQ0G8KWP7M0P5D2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Security-XH5Z2B62R286N2XP3U4U5WO1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Foundation-EV34XACZPF4L947ZBK93AF6YV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/OSLog-CI17TUEDN7W85H2UW0C0YP5E1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/OpenGLES-2IYIALO4UMUHQ4R8PS91COFX5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/DataDetection-7XTKRMHGYJ5WODVMCADWCRJWE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Accessibility-7ETX4Q1KQS0LETDAC4LTD4Z7T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/AppIntents-3UP5CL6YUE2Q5PDARL01A4BDE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/UIUtilities-4B0KP0BGZJSKS4JWR7I5OU1N7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Symbols-9391AT1RCM4CIF39NKFYTFJRG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/FileProvider-9QGUIXQOBW9VWDO3DLA15PKWU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreTransferable-9I5TXCOP95DDKYD9F6EZ7KR57.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/UserNotifications-EK7ZT91VP1QC7F1PHNVSEYJOB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/IOSurface-8JUPFIP9Z502IM37EU2PX10MD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/RelevanceKit-NYTD1415EU7S4M0VA7P2OTO3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreMIDI-2EGP9GW5SE9C0QHNGBH2HDVXN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Metal-4A1DBRJ0HS6LV9PAFE8FBAHYS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/_LocationEssentials-20SZUA34M52WTD4OAZVET7AKO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/AudioToolbox-2HNTB0MDX7KPVU0XQR11VKSRR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreLocation-6NNM78YAR41A59OA0R6U5DUOX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreVideo-32U5J4RI654TBCPPO6CEEG30R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreData-92WHNPICCNOP0JWJTB2MF7BGP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreMotion-B0KKSUMIZPM25Q05CZKV19755.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreML-3EH9FWGV3ATL8GZVPKJOI6PKC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Accelerate-6ABXRU086LWS64KEB1GCP64GT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreMedia-2KT6ZGIFOMF770G8YSSH10XQ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/QuartzCore-19N5O7W9UQNGTB66HJJ7WPS2R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Vision-5D2C9LWFWE4V8E0HSF1ZQZCXT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/AVFAudio-AKB1613NT68BQFNTQSXKXLSE8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/MediaToolbox-7839Q95LF5H3QZBPJXWCGHEYZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreImage-7VX3HPVQJT188MQKFP831KCJQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/SwiftUICore-3M1P42VOBSJ7TY0NQTI1K0W50.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/AlarmKit-EAOHP7Z1CMJG8BDI0D8NHA41I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/UniformTypeIdentifiers-33WHZSWPEZ2Y313VBK5L5PDYA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/UIKit-C6P4QS5GL72VKF6WO1JD1XUF7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Network-BJCWHUI24V17H3UCUD2V6INU4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/CoreSpotlight-41S2WQARZ4HAY51WPT00YQ7WB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/AVRouting-ECVTYTIJL025FLBE3ZEYK219Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/AVFoundation-939M5GFV7CAR3Z8Z8K197ZKDW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/SwiftUI-421TXYZB113ZNMYXQBTD9S03.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/MediaPlayer-3LLWU45VSF8O1NYUFCX3W1CGV.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Rooster (in target 'Rooster' from project 'Rooster')
+
+EmitSwiftModule normal arm64 (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 Compiling\ Sound.swift,\ Sounds.swift,\ Stats.swift,\ Store.swift,\ Theme.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Sound.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Sounds.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Stats.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Store.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Theme.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Rooster' from project 'Rooster')
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Sound.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Sounds.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Stats.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Store.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Theme.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 Compiling\ Models.swift,\ Planner.swift,\ RingScheduler.swift,\ RingView.swift,\ RoosterApp.swift,\ SettingsView.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Models.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Planner.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/RingScheduler.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/RingView.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/RoosterApp.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/SettingsView.swift (in target 'Rooster' from project 'Rooster')
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Models.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Planner.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/RingScheduler.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/RingView.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/RoosterApp.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/SettingsView.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Rooster (in target 'Rooster' from project 'Rooster')
+
+SwiftDriver\ Compilation\ Requirements Rooster normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rooster -Onone @/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-generated-files.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-own-target-headers.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-project-headers.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-Swift.h -working-directory /Users/runner/work/rooster-alarm-/rooster-alarm- -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Models.swift, Planner.swift, RingScheduler.swift, RingView.swift, RoosterApp.swift, SettingsView.swift (in target 'Rooster' from project 'Rooster')
+
+SwiftCompile normal arm64 Compiling\ AlarmsView.swift,\ AnalyticsView.swift,\ Camera.swift,\ Demo.swift,\ HomeView.swift,\ MissionViews.swift,\ Missions.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/AlarmsView.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/AnalyticsView.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Demo.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/HomeView.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/App/MissionViews.swift /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Missions.swift (in target 'Rooster' from project 'Rooster')
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/AlarmsView.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/AnalyticsView.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Demo.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/HomeView.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/App/MissionViews.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/MissionViews.swift:120:77: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")`
+            (Text(String(phrase.prefix(right))).foregroundColor(Theme.good) + Text(String(phrase.dropFirst(right))))
+                                                                            ^
+
+SwiftCompile normal arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/Core/Sources/RoosterCore/Missions.swift (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:97:86: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        await withCheckedContinuation { done in queue.async { done.resume(returning: self.latest) } }
+                                                                                     ^
+/Users/runner/work/rooster-alarm-/rooster-alarm-/App/Camera.swift:7:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate, AVCaptureMetadataOutputObjectsDelegate {
+            ^
+
+SwiftMergeGeneratedHeaders /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/Rooster-Swift.h /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-Swift.h (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-Swift.h -o /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/Rooster-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling Sound.swift, Sounds.swift, Stats.swift, Store.swift, Theme.swift, GeneratedAssetSymbols.swift (in target 'Rooster' from project 'Rooster')
+
+Copy /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftmodule (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftmodule /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftdoc (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftdoc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.abi.json (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.abi.json /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftsourceinfo (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftsourceinfo /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+LinkAssetCatalog /Users/runner/work/rooster-alarm-/rooster-alarm-/App/Assets.xcassets (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-linkAssetCatalog --thinned /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app --plist-output /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/AppIcon60x60@2x.png (in target 'Rooster' from project 'Rooster')
+note: Emplaced /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/AppIcon76x76@2x~ipad.png (in target 'Rooster' from project 'Rooster')
+note: Emplaced /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Assets.car (in target 'Rooster' from project 'Rooster')
+
+ProcessInfoPlistFile /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Info.plist /Users/runner/work/rooster-alarm-/rooster-alarm-/build-info/Info.plist (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-infoPlistUtility /Users/runner/work/rooster-alarm-/rooster-alarm-/build-info/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/assetcatalog_generated_info.plist -o /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling AlarmsView.swift, AnalyticsView.swift, Camera.swift, Demo.swift, HomeView.swift, MissionViews.swift, Missions.swift (in target 'Rooster' from project 'Rooster')
+
+SwiftDriver\ Compilation Rooster normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Rooster -Onone @/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-generated-files.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-own-target-headers.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-project-headers.hmap -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-Swift.h -working-directory /Users/runner/work/rooster-alarm-/rooster-alarm- -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster.debug.dylib normal (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.LinkFileList -install_name @rpath/Rooster.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.swiftmodule @/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-ExecutorLinkFileList-normal-arm64.txt (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    construct-stub-executor-link-file-list /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Rooster' from project 'Rooster')
+
+Ld /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster normal (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster.debug.dylib -o /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster
+
+ExtractAppIntentsMetadata (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.pZHNvX/Metal.xctoolchain --module-name Rooster --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier app.rooster.alarm --output /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster --dependency-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster_dependency_info.dat --stringsdata-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.SwiftFileList --metadata-file-list /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Objects-normal/arm64/Rooster.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-31 03:16:26.947 appintentsmetadataprocessor[5413:20929] Starting appintentsmetadataprocessor export
+2026-12-31 03:16:27.035 appintentsmetadataprocessor[5413:20929] Writing Metadata.appintents
+2026-12-31 03:16:27.035 appintentsmetadataprocessor[5413:20929] Metadata root: /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Metadata.appintents
+
+CopySwiftLibs /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Rooster.debug.dylib --scan-folder /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Frameworks --scan-folder /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/PlugIns --scan-folder /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/SystemExtensions --scan-folder /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.pZHNvX/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Info.plist --temp-dir-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/ssu --bundle-id app.rooster.alarm --product-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app --extracted-metadata-path /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Metadata.appintents --metadata-file-list /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Intermediates.noindex/Rooster.build/Debug-iphonesimulator/Rooster.build/Rooster.DependencyMetadataFileList --source-file /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app/Info.plist --archive-ssu-assets
+2026-12-31 03:16:27.121 appintentsnltrainingprocessor[5445:21008] Parsing options for appintentsnltrainingprocessor
+2026-12-31 03:16:27.123 appintentsnltrainingprocessor[5445:21008] Starting AppIntents SSU YAML Generation
+2026-12-31 03:16:27.178 appintentsnltrainingprocessor[5445:21008] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-RegisterExecutionPolicyException /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app
+
+Validate /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    builtin-validationUtility /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app (in target 'Rooster' from project 'Rooster')
+    cd /Users/runner/work/rooster-alarm-/rooster-alarm-
+    /usr/bin/touch -c /Users/runner/work/rooster-alarm-/rooster-alarm-/build/Build/Products/Debug-iphonesimulator/Rooster.app
+
+** BUILD SUCCEEDED **
+
