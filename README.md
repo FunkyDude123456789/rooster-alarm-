@@ -7,6 +7,7 @@ Needs an iPhone on iOS 26. It is built on GitHub's Macs, because iPhone apps can
 ## Getting it onto the phone
 1. Put this folder in a GitHub repository. Every upload starts the build by itself (Actions tab).
 2. When it is green, open the run and download **Rooster-iPhone-app**. Unzip it to get `Rooster.ipa`.
+   The newest one that passed every test is also on the `results` branch.
 3. On the PC install iTunes and iCloud **from apple.com**, not from the Microsoft Store, and then Sideloadly from sideloadly.io.
 4. Connect the iPhone by cable, tap Trust, drag `Rooster.ipa` into Sideloadly and sign in with your Apple ID.
 5. On the iPhone: Settings > General > VPN & Device Management > trust your Apple ID. Then
