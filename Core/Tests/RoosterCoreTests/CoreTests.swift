@@ -350,11 +350,10 @@ final class LabelTests: XCTestCase {
         print("KNOWN LABELS:", known.sorted().joined(separator: " "))
         let main: [PhotoTarget] = [.bed, .sky, .grass, .toilet]
         for t in main + HuntItem.all.map({ PhotoTarget.thing($0) }) {
-            let ok = t.labels.filter(known.contains)
-            print("LABELS", t.ask, "->", ok, "unknown:", t.labels.filter { !known.contains($0) })
-            XCTAssertFalse(ok.isEmpty, "Nothing recognises: \(t.ask)")
+            let unknown = t.labels.filter { !known.contains($0) }
+            XCTAssertEqual(unknown, [], "Apple has no such name, for: \(t.ask)")
         }
-        XCTAssertFalse(known.isDisjoint(with: PhotoJudge.screens))
+        XCTAssertEqual(PhotoJudge.screens.filter { !known.contains($0) }, [])
     }
 }
 #endif

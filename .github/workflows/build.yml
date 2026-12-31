@@ -101,6 +101,8 @@ jobs:
             tail -c 60000 "$f" > $n-end.txt
           done
           cp -r ../got/screens . 2>/dev/null || true
+          # The app itself is only handed on when every test passed.
+          if [ "${{ needs.tests.result }}" = success ]; then cp ../got/Rooster-iPhone-app/Rooster.ipa . || true; fi
           echo "${{ github.sha }} tests=${{ needs.tests.result }} app=${{ needs.app.result }} screens=${{ needs.screens.result }}" > result.txt
           git init -q -b results && git config user.name Rooster && git config user.email rooster@users.noreply.github.com
           git add -A && git commit -qm "Results of ${{ github.sha }}"

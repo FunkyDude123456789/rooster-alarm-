@@ -84,10 +84,10 @@ enum PhotoTarget: Equatable {
     /// Names used by Apple's on-device picture recognition. One match is enough.
     var labels: [String] {
         switch self {
-        case .bed: return ["bed", "bedding", "bedroom", "pillow", "blanket"]
+        case .bed: return ["bed", "bedding", "bedroom", "pillow"]
         case .sky: return ["sky", "blue_sky", "cloudy", "sunset_sunrise", "night_sky", "storm"]
-        case .grass: return ["grass", "lawn", "yard"]
-        case .toilet: return ["toilet_seat", "toilet", "bathroom_fixture"]
+        case .grass: return ["grass"]
+        case .toilet: return ["toilet_seat"]
         case .thing(let i): return i.labels
         }
     }
@@ -103,21 +103,21 @@ struct HuntItem: Equatable, Codable {
         HuntItem(name: "a chair", labels: ["chair", "chair_other", "armchair", "folding_chair"]),
         HuntItem(name: "a spoon or fork", labels: ["spoon", "fork", "utensil", "tableware"]),
         HuntItem(name: "a mug or cup", labels: ["mug", "cup", "coffee", "drinking_glass"]),
-        HuntItem(name: "a bottle", labels: ["bottle", "water_bottle"]),
-        HuntItem(name: "a clock or watch", labels: ["clock", "wall_clock", "alarm_clock", "watch", "wristwatch"]),
-        HuntItem(name: "a houseplant", labels: ["houseplant", "potted_plant", "flower_arrangement", "vase"]),
-        HuntItem(name: "a bag or backpack", labels: ["backpack", "bag", "handbag", "luggage"]),
+        HuntItem(name: "a bottle", labels: ["bottle", "wine_bottle"]),
+        HuntItem(name: "a clock or watch", labels: ["clock", "watch", "timepiece"]),
+        HuntItem(name: "a houseplant", labels: ["decorative_plant", "plant", "foliage", "flower", "flower_arrangement"]),
+        HuntItem(name: "a bag or backpack", labels: ["backpack", "bag", "purse", "luggage"]),
         HuntItem(name: "a lamp", labels: ["lamp", "light", "chandelier"]),
-        HuntItem(name: "a sink", labels: ["sink", "faucet"]),
+        HuntItem(name: "a sink", labels: ["kitchen_sink", "washbasin", "kitchen_faucet", "bathroom_faucet"]),
         HuntItem(name: "the fridge", labels: ["refrigerator"]),
-        HuntItem(name: "a towel", labels: ["towel"]),
+        HuntItem(name: "an oven or microwave", labels: ["oven", "kitchen_oven", "microwave", "stove", "toaster_oven"]),
         HuntItem(name: "an umbrella", labels: ["umbrella"]),
         HuntItem(name: "scissors", labels: ["scissors"]),
-        HuntItem(name: "a piece of fruit", labels: ["fruit", "apple", "banana", "orange", "citrus_fruit", "lemon"]),
-        HuntItem(name: "a ball", labels: ["ball", "soccer_ball", "basketball", "tennis_ball"]),
+        HuntItem(name: "a piece of fruit", labels: ["fruit", "apple", "banana", "oranges", "citrus_fruit", "lemon"]),
+        HuntItem(name: "a ball", labels: ["ball", "basketball", "baseball", "volleyball", "golf_ball"]),
         HuntItem(name: "a bowl or plate", labels: ["bowl", "plate", "tableware"]),
         HuntItem(name: "a hat or cap", labels: ["hat", "baseball_hat", "headgear"]),
-        HuntItem(name: "the stairs or a door", labels: ["stairs", "door", "staircase"]),
+        HuntItem(name: "the stairs or a door", labels: ["stairs", "door"]),
     ]
 }
 
@@ -134,7 +134,7 @@ enum PhotoVerdict: Equatable {
 }
 
 enum PhotoJudge {
-    static let screens = ["computer_monitor", "laptop", "television", "screenshot", "computer", "tablet_computer", "phone",
+    static let screens = ["computer_monitor", "laptop", "television", "screenshot", "computer", "phone",
                           "consumer_electronics"]
     static let need: Float = 0.30
     static let screenLimit: Float = 0.55
